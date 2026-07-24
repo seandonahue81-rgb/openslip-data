@@ -1,0 +1,567 @@
+{
+  "private": null,
+  "public": {
+    "date": "2026-07-24",
+    "generated_at": "2026-07-24T23:55:24.494238+00:00",
+    "promos": [
+      {
+        "book": "fanduel",
+        "book_label": "Fanduel",
+        "desc": "50% profit boost token (any MLB)",
+        "ev_units": 7.55,
+        "verdict": "+EV"
+      },
+      {
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "desc": "$25 no-sweat first bet",
+        "ev_units": 9.38,
+        "verdict": "+EV"
+      },
+      {
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "desc": "$10 free bet",
+        "ev_units": 7.5,
+        "verdict": "+EV"
+      }
+    ],
+    "price_board": [
+      {
+        "market": "Hits",
+        "player": "Ryan O'Hearn",
+        "side": "over",
+        "line": 0.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": 170,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Ryan O'Hearn",
+        "side": "under",
+        "line": 0.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -175,
+        "tag": "bet",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Pete Crow-Armstrong",
+        "side": "over",
+        "line": 2.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 135,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Pete Crow-Armstrong",
+        "side": "under",
+        "line": 2.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -175,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Salvador Perez",
+        "side": "over",
+        "line": 2.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 142,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Salvador Perez",
+        "side": "under",
+        "line": 2.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -185,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Hao-Yu Lee",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 146,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Hao-Yu Lee",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -190,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Gabriel Moreno",
+        "side": "over",
+        "line": 2.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -125,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Gabriel Moreno",
+        "side": "under",
+        "line": 2.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -105,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Max Kepler",
+        "side": "over",
+        "line": 2.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 115,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Max Kepler",
+        "side": "under",
+        "line": 2.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -143,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Andr\u00e9s Chaparro",
+        "side": "over",
+        "line": 2.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 210,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Andr\u00e9s Chaparro",
+        "side": "under",
+        "line": 2.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -240,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "James Wood",
+        "side": "over",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 105,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "James Wood",
+        "side": "under",
+        "line": 1.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -125,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Kyle Schwarber",
+        "side": "over",
+        "line": 2.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 180,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Kyle Schwarber",
+        "side": "under",
+        "line": 2.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -213,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Austin Riley",
+        "side": "over",
+        "line": 0.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": -105,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Austin Riley",
+        "side": "under",
+        "line": 0.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -115,
+        "tag": "bet",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Travis Bazzana",
+        "side": "over",
+        "line": 0.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": 105,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Travis Bazzana",
+        "side": "under",
+        "line": 0.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -130,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Jonathan Aranda",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 131,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Jonathan Aranda",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -160,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Jonny Deluca",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 106,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Jonny Deluca",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -135,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Chase DeLauter",
+        "side": "over",
+        "line": 2.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 111,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Chase DeLauter",
+        "side": "under",
+        "line": 2.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -148,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Shohei Ohtani",
+        "side": "over",
+        "line": 1.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": 100,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Shohei Ohtani",
+        "side": "under",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -129,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Luis Robert Jr.",
+        "side": "over",
+        "line": 4.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -110,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Luis Robert Jr.",
+        "side": "under",
+        "line": 4.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -115,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Wilyer Abreu",
+        "side": "over",
+        "line": 0.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": -155,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Wilyer Abreu",
+        "side": "under",
+        "line": 0.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 120,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Daulton Varsho",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -112,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Daulton Varsho",
+        "side": "under",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -120,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Pitcher K",
+        "player": "Trey Yesavage",
+        "side": "over",
+        "line": 5.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -118,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Pitcher K",
+        "player": "Trey Yesavage",
+        "side": "under",
+        "line": 5.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": -105,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Willson Contreras",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": -152,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Willson Contreras",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 120,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Pitcher K",
+        "player": "Davis Martin",
+        "side": "over",
+        "line": 4.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 120,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Pitcher K",
+        "player": "Davis Martin",
+        "side": "under",
+        "line": 4.5,
+        "book": "fanduel",
+        "book_label": "Fanduel",
+        "price": -140,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Christian Walker",
+        "side": "over",
+        "line": 0.5,
+        "book": "fanatics",
+        "book_label": "Fanatics",
+        "price": -150,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Hits",
+        "player": "Christian Walker",
+        "side": "under",
+        "line": 0.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 115,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Sam Antonacci",
+        "side": "over",
+        "line": 1.5,
+        "book": "draftkings",
+        "book_label": "Draftkings",
+        "price": -160,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Sam Antonacci",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": 135,
+        "tag": "play",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Braden Montgomery",
+        "side": "over",
+        "line": 1.5,
+        "book": "williamhill_us",
+        "book_label": "Caesars",
+        "price": 140,
+        "tag": "pass",
+        "best": true
+      },
+      {
+        "market": "Total Bases",
+        "player": "Braden Montgomery",
+        "side": "under",
+        "line": 1.5,
+        "book": "betmgm",
+        "book_label": "Betmgm",
+        "price": -175,
+        "tag": "play",
+        "best": true
+      }
+    ],
+    "public_stats": {
+      "days": 1,
+      "first_day": "2026-07-24",
+      "last_day": "2026-07-24"
+    },
+    "public_ledger": [],
+    "disclaimer": "Open Slip publishes market prices and promotional value for informational purposes only. This is not betting advice and not a guarantee of profit. Odds move \u2014 always confirm the number at the book before wagering. 21+. Gambling problem? Call 1-800-GAMBLER."
+  }
+}
